@@ -4,7 +4,6 @@
 I was inspired by my mom, who is a professional trainer. I wanted to build something simple yet useful that could help her and others keep track of workouts and progress in a smarter way.
 This Python project is a **command-line workout tracker** that lets users record workouts,
 view progress, and get simple recommendations for the next session.  
-It was built as a **CS 313E final project** to demonstrate Python programming, algorithms, and data structures.
 
 ### Main Features
 - Add, view, and analyze workouts.
